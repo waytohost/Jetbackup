@@ -23,6 +23,10 @@ bash /usr/src/jetbackup.sh
 */30 * * * * /bin/bash /usr/src/jetbackup.sh >> /var/log/jetbackup-rerun.log 2>&1
 ```
 
+## To discard all output instead of logging:
+
+*/30 * * * * /bin/bash /usr/src/jetbackup.sh >/dev/null 2>&1
+
 ## Verify
 
 View logs:
