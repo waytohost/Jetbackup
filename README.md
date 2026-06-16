@@ -25,7 +25,10 @@ bash /usr/src/jetbackup.sh
 
 ## To discard all output instead of logging:
 
+
+```cron
 */30 * * * * /bin/bash /usr/src/jetbackup.sh >/dev/null 2>&1
+```
 
 ## Verify
 
